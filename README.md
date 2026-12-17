@@ -2,6 +2,8 @@
 
 Web Technologies – Assignment #4 · Aftab Ahmad (Fa24/BSCS/259), Section I · Submitted to Sir Hammad Shaukat
 
+**Live site:** https://devops-aftab.github.io/WebTech-Assignment-4/
+
 A responsive single-page ordering app built with HTML, CSS and plain JavaScript (no libraries).
 
 - **Part A:** customer name, contact number and order type with validation; Start Order unlocks the menu.
